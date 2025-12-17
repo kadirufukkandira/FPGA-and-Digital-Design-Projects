@@ -1,0 +1,26 @@
+# 12 MHz clock
+set_io clk        35
+set_io pico_reset 37
+
+# RS232
+set_io ser_rx      4 # 8A
+set_io ser_tx      21 # 23B
+
+# SPI Flash
+set_io flash_clk  15
+set_io flash_csb  16
+set_io flash_io0  14
+set_io flash_io1  17
+set_io flash_io2  12
+set_io flash_io3  13
+
+# LEDs (PMOD 2)
+set_io led1       3
+set_io led2       47
+set_io led3       48
+set_io led4       44
+set_io led5       45
+
+# Onboard LEDs
+set_io ledr_n     18
+set_io ledg_n     11
