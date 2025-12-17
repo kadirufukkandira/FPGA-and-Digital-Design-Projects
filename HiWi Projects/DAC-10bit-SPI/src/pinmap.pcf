@@ -1,0 +1,6 @@
+# Pin Assignments for spi_interface
+set_io clk    J3   # Clock input
+set_io CS     B2   # Chip Select / Load
+set_io SCK    B1   # Serial Clock
+
+set_io MOSI    D2   # Serial Data Input

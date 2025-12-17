@@ -1,0 +1,23 @@
+# Pin Mapping for iCE40HX-8K Breakout Board
+
+# Clock and Control Signals
+set_io --warn-no-port hwclk        J3    # Main clock signal (12 MHz)
+set_io --warn-no-port adc_rdy          G16   # ADC Ready/Write signal (WR/RDY)
+set_io --warn-no-port adc_int_i      H16   # ADC Interrupt signal (INT)
+
+# ADC Data Bits
+set_io --warn-no-port adc_db[0]        C16   # ADC Data bit 0 (DB0)
+set_io --warn-no-port adc_db[1]        B16   # ADC Data bit 1 (DB1)
+set_io --warn-no-port adc_db[2]        D16   # ADC Data bit 2 (DB2)
+set_io --warn-no-port adc_db[3]        D14   # ADC Data bit 3 (DB3)
+set_io --warn-no-port adc_db[4]        E16   # ADC Data bit 4 (DB4)
+set_io --warn-no-port adc_db[5]        D15   # ADC Data bit 5 (DB5)
+set_io --warn-no-port adc_db[6]        F16   # ADC Data bit 6 (DB6)
+set_io --warn-no-port adc_db[7]        E14   # ADC Data bit 7 (DB7)
+
+# ADC Control Signals
+set_io --warn-no-port adc_cs           G15   # ADC Chip Select (CS)
+set_io --warn-no-port adc_rd           F15   # ADC Read signal (RD)
+
+# UART Transmit Signal
+set_io --warn-no-port ftdi_tx      B12   # UART transmit line (TX)

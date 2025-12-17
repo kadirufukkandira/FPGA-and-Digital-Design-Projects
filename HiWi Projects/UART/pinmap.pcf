@@ -1,0 +1,4 @@
+# Pin assignments
+set_io led1 B5
+set_io hwclk J3
+set_io ftdi_tx B12

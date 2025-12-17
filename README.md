@@ -1,0 +1,1 @@
+I am Kadir Ufuk Kandıra a Microelectronics engineer and Master of Science graduate from Hamburg University of Technology. This is my portfolio for FPGA and digital design. Here I share the hardware projects I built during my internships student jobs and university studies. These projects show my skills in VHDL and Verilog and how I design and verify digital systems.

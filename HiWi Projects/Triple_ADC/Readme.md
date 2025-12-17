@@ -1,0 +1,2 @@
+- This design interfaces with 3 MAXIM ADC0820 analog-to-digital converter (ADC), retrieves its digital output, and transmits the data via UART for a single ADC channel.
+- Lattice iCE40 HX8K

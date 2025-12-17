@@ -1,0 +1,43 @@
+# Clock
+set_io              clk                 J3
+
+# LEDs
+set_io              out_led[0]              B5
+set_io              out_led[1]              B4
+set_io              out_led[2]              A2
+set_io              out_led[3]              A1
+set_io              out_led[4]              C5
+set_io              out_led[5]              C4
+set_io              out_led[6]              B3
+set_io              out_led[7]              C3
+
+# Inputs
+set_io              in_adc_data[0]      B16
+set_io              in_adc_data[1]      D14
+set_io              in_adc_data[2]      D15
+set_io              in_adc_data[3]      C16
+set_io              in_adc_data[4]      D16
+set_io              in_adc_data[5]      E16
+set_io              in_adc_data[6]      F16
+set_io              in_adc_data[7]      E14
+
+
+set_io              debug_signal1        P16
+set_io              debug_signal_tx        P15
+set_io              out_adc_cs_n            G16
+set_io              out_adc_convst_n        F15
+set_io              out_read_n              H16
+set_io              in_eoc_n                K15
+set_io              out_adc_channel[0]      K14
+set_io              out_adc_channel[1]      G14
+set_io              out_adc_channel[2]      J15
+
+#set_io              uart_rx            B10
+set_io              out_uart_tx             B12
+set_io              in_uart_rx              B10
+#set_io              out_uart_tx_dbg      B14
+#set_io              uart_txed           P16
+#set_io              adc_ctrl_done       P15     # only for debug (not connected to anything)
+#set_io              pwm_out             R15
+#set_io              fifo_read_enable    M15
+#set_io              clk_buf_top         L16
